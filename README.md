@@ -38,7 +38,7 @@ import numpy as np
 ```
  
 ## 🍉🍈🍇 Create Data on The Number of Rooms 🍇🍈🍉
-First we import the required libraries. Then create dummy data using a numpy array.
+First we import the required libraries. Then create dummy data using a numpy arrays.
 
 ```
 bedrooms = np.array([1,1,2,2,3,4,4,5,5,5])
